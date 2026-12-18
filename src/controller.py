@@ -59,6 +59,8 @@ if not screens:
 
 commands = queue.Queue()
 
+print("Looking in:", FOLDERS)
+print("Found", len(screens), "screens")
 
 def read_input():
     while True:
