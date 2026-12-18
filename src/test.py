@@ -1,14 +1,7 @@
-from rgbmatrix import RGBMatrix, RGBMatrixOptions
 import time
+from matrix_config import create_matrix
 
-options = RGBMatrixOptions()
-options.rows = 64
-options.cols = 64
-options.chain_length = 1
-options.hardware_mapping = 'regular'
-options.gpio_slowdown = 4
-
-matrix = RGBMatrix(options=options)
+matrix = create_matrix()
 
 try:
     for color in [(255, 0, 0), (0, 255, 0), (0, 0, 255)]:
