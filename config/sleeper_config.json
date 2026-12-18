@@ -1,0 +1,21 @@
+{
+    
+    "users": [
+        {
+        "user_id": "1129655428285198336",
+        "username": "reecejf", 
+        "leagues": [
+              {"league_name": "Sweep",
+               "league_id": "1388204550631997440"},
+              {"league_name": "Farrell Fantasy League",
+               "league_id": "1400548384619692032"},
+              {"league_name": "Da League",
+               "league_id": "1389347959316951040"}
+            ]
+        }
+    ],
+
+
+    "players": "players.json"
+
+}

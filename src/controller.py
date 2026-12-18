@@ -7,7 +7,7 @@ from matrix_config import create_matrix
 from font import FONT
 
 PANEL = 64
-FOLDERS = [os.path.expanduser("~/led/logos_64"), os.path.expanduser("~/led/images")]
+FOLDERS = [os.path.expanduser("~/led/images")]
 EXTS = (".png", ".gif", ".webp", ".jpg", ".jpeg")
 
 
